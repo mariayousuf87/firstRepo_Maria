@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My First HTML5 Assignment</h1>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#lists">Lists</a> |
+            <a href="#media">Media</a> |
+            <a href="#form">Form</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h1>My Name is Maria</h1>
+        <h2>Parents: Mr. Yousuf & Mrs. Yousuf</h2>
+        <h3>Email: maria@gmail.com</h3>
+        <h4>Password: ********</h4>
+        <h5>Description: I am a student of Software Engineering, learning HTML5 and web development basics.</h5>
+        <h6>Contact Number: +92 300 1234567</h6>
+
+
+        <br>
+        <p>
+            <b>COVID-19</b>, caused by the <i>SARS-CoV-2</i> virus, emerged in late <mark>2019</mark> and rapidly evolved into a global pandemic.  
+            <br> It primarily spreads through respiratory droplets and caused widespread illness, overwhelming healthcare systems and leading to significant economic and social disruption.  <br>
+            The <u>development</u> of effective vaccines proved to be a major turning point, helping to control the spread and reduce the severity of the disease for many people around the world.
+        </p>
+
+        <p><b>Bold</b>, <i>Italic</i>, <u>Underline</u>, <mark>Highlighted</mark> text example.</p>
+    </section>
+
+    <section id="lists">
+        <h2>Lists Example</h2>
+        <h3>Ordered List</h3>
+        <ol>
+            <li>First Item</li>
+            <li>Second Item</li>
+            <li>Third Item</li>
+        </ol>
+
+        <h3>Unordered List</h3>
+        <ul>
+            <li>Apple</li>
+            <li>Banana</li>
+            <li>Mango</li>
+        </ul>
+
+        <h3>Description List</h3>
+        <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language</dd>
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets</dd>
+        </dl>
+    </section>
+
+    <section id="media">
+        <h2>Links, Images and Multimedia</h2>
+        <p>Visit <a href="https://www.google.com" target="_blank">Google</a></p>
+
+        <img src="https://www.w3schools.com/w3images/lights.jpg" alt="Sample Image" width="300">
+
+
+        <h3>Audio Example</h3>
+  
+        <audio controls>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+
+        <h3>Video Example</h3>
+
+
+        <video controls width="320">
+  <source src="https://sample-videos.com/video321/mp4/720/big_buck_bunny_720p_1mb.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+
+    </section>
+
+    <section>
+        <h2>Table Example</h2>
+        <table border="1" cellpadding="5">
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Contact</th>
+            </tr>
+            <tr>
+                <td>Safia</td>
+                <td>sufiya@gmail.com</td>
+                <td>03141234567</td>
+            </tr>
+            <tr>
+                <td>Jaweria</td>
+                <td>jaweria@gmail.com</td>
+                <td>03131234567</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="form">
+        <h2>Registration Form</h2>
+        <form>
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob"><br><br>
+
+            <label for="gender">Gender:</label><br>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female <br><br>
+
+            <label for="hobbies">Hobbies:</label><br>
+            <input type="checkbox" name="hobby" value="reading"> Reading
+            <input type="checkbox" name="hobby" value="sports"> Sports
+            <input type="checkbox" name="hobby" value="music"> Music <br><br>
+
+            <label for="country">Country:</label><br>
+            <select name="country" id="country">
+                <option value="pakistan">Pakistan</option>
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+            </select><br><br>
+
+            <input type="submit" value="Register">
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 My HTML Assignment | Made by Maria</p>
+    </footer>
+</body>
+</html>
